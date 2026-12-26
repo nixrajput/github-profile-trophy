@@ -9,8 +9,7 @@
 
 ## Local Run
 
-Create `.env` file to project root directory, and write your GitHub token to the
-`.env` file. Please select the authority of `repo` when creating token.
+Create `.env` file to project root directory, and write your GitHub token to the `.env` file. Please select the authority of `repo` when creating token.
 
 ```properties
 GITHUB_TOKEN1=XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
@@ -45,10 +44,7 @@ Read the [.editorconfig](./.editorconfig)
 
 ## Pull Requests
 
-Pull requests are always welcome! In general, they should a single concern in
-the least number of changed lines as possible. For changes that address core
-functionality, it is best to open an issue to discuss your proposal first. I
-look forward to seeing what you come up with!
+Pull requests are always welcome! In general, they should a single concern in the least number of changed lines as possible. For changes that address core functionality, it is best to open an issue to discuss your proposal first. I look forward to seeing what you come up with!
 
 ## Run deno lint
 

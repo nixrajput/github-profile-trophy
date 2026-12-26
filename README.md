@@ -43,12 +43,9 @@
   - [Contributing](#contributing)
   - [Contributors](#contributors)
   - [License](#license)
-  - [Support the project](#support-the-project)
   - [Connect](#connect)
 
-Self-hosted service behind the trophy row on [nixrajput's profile README](https://github.com/nixrajput).
-The upstream public instance was disabled for cost reasons, so this runs on our own Vercel
-deployment and our own GitHub tokens.
+Self-hosted service behind the trophy row on [nixrajput's profile README](https://github.com/nixrajput). The upstream public instance was disabled for cost reasons, so this runs on our own Vercel deployment and our own GitHub tokens.
 
 **Endpoint:** `https://github-profile-trophy.nixrajput.com`
 
@@ -88,8 +85,7 @@ The acquisition condition is secret, but you can see this.
   <img width="110" src="https://github.com/user-attachments/assets/40461f38-a317-431c-93d2-a56c2e803cf3" />
 </p>
 
-There are only a few secret trophies. Therefore, if you come up with interesting
-conditions, I will consider adding a trophy. I am waiting for contributions.
+There are only a few secret trophies. Therefore, if you come up with interesting conditions, I will consider adding a trophy. I am waiting for contributions.
 
 # About Display details
 
@@ -172,8 +168,7 @@ You can also exclude ranks.
 https://github-profile-trophy.nixrajput.com/?username=nixrajput&rank=-C,-B
 ```
 
-**NOTE: Since `UNKNOWN` is denoted by `?`, in order to include or exclude it you
-will have to use `rank=?` and `rank=-?` respectively**
+**NOTE: Since `UNKNOWN` is denoted by `?`, in order to include or exclude it you will have to use `rank=?` and `rank=-?` respectively**
 
 ## Specify the maximum row & column size
 
@@ -211,8 +206,7 @@ Adaptive column
 https://github-profile-trophy.nixrajput.com/?username=nixrajput&column=-1
 ```
 
-You can set `column` to `-1` to adapt the width to the number of trophies, the
-parameter `row` will be ignored.
+You can set `column` to `-1` to adapt the width to the number of trophies, the parameter `row` will be ignored.
 
 ## Apply theme
 
@@ -553,8 +547,7 @@ https://github-profile-trophy.nixrajput.com/?username=nixrajput&no-frame=true
 
 ## Generate an svg file localy
 
-Using the render_svg.ts script you can generate your trophys as an svg file
-given your username, (Enviroment Vars: See [env-example](env-example)).
+Using the render_svg.ts script you can generate your trophys as an svg file given your username, (Enviroment Vars: See [env-example](env-example)).
 
 Usage:
 
@@ -564,9 +557,7 @@ deno run --allow-net --allow-env --allow-read --allow-write ./render_svg.ts USER
 
 ## Generate an svg inside Github CI (Workflow)
 
-Using the provided github action you can easly generate the trophy inside an
-github workflow. This eliminates the needs of an online service running but you
-have to manualy update rerun the action to update the file.
+Using the provided github action you can easly generate the trophy inside an github workflow. This eliminates the needs of an online service running but you have to manualy update rerun the action to update the file.
 
 Usage:
 
@@ -591,14 +582,10 @@ Deployed to Vercel from this repo's `master` branch. The service is Deno, entry 
 | `ENABLE_REDIS`                                                    | Set to `true` to turn on the Redis response cache.                         |
 | `REDIS_HOST` / `REDIS_PORT` / `REDIS_USERNAME` / `REDIS_PASSWORD` | Redis connection, read only when `ENABLE_REDIS=true`.                      |
 
-Caching is already built in and needs no code: responses are held for 24 hours in Redis
-(`src/config/cache.ts`) on top of a 24 hour CDN edge cache. Turning Redis on is the cheapest
-way to keep GitHub API usage down.
+Caching is already built in and needs no code: responses are held for 24 hours in Redis (`src/config/cache.ts`) on top of a 24 hour CDN edge cache. Turning Redis on is the cheapest way to keep GitHub API usage down.
 
 > [!TIP]
-> `action.yml` renders the SVG inside a GitHub workflow and commits the file, which costs one
-> API call per scheduled run and none at page-view time. See
-> [Generate an svg inside Github CI](#generate-an-svg-inside-github-ci-workflow).
+> `action.yml` renders the SVG inside a GitHub workflow and commits the file, which costs one API call per scheduled run and none at page-view time. See [Generate an svg inside Github CI](#generate-an-svg-inside-github-ci-workflow).
 
 ## 🛠 Local development
 
@@ -627,29 +614,7 @@ Thanks to everyone who has contributed to github-profile-trophy.
 
 Licensed under the **MIT** license - see [LICENSE](LICENSE).
 
-Derived from [ryo-ma/github-profile-trophy](https://github.com/ryo-ma/github-profile-trophy) by ryo-ma, used under the MIT License. The original
-copyright notice is retained in [LICENSE](LICENSE). This repository is an independent
-deployment and is not affiliated with or endorsed by the original author.
-
-## Support the project
-
-<div align="center">
-
-github-profile-trophy is MIT licensed and free to use, always. If it earns a place on your profile, sponsorship is welcome.
-
-<br />
-
-<a href="https://github.com/sponsors/nixrajput">
-  <img src="https://img.shields.io/badge/Sponsor_on_GitHub-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="GitHub Sponsors" />
-</a>
-<a href="https://ko-fi.com/nixrajput">
-  <img src="https://img.shields.io/badge/Ko--fi-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white" alt="Ko-fi" />
-</a>
-<a href="https://www.buymeacoffee.com/nixrajput">
-  <img src="https://img.shields.io/badge/Buy_Me_a_Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" alt="Buy Me a Coffee" />
-</a>
-
-</div>
+Derived from [ryo-ma/github-profile-trophy](https://github.com/ryo-ma/github-profile-trophy) by ryo-ma, used under the MIT License. The original copyright notice is retained in [LICENSE](LICENSE). This repository is an independent deployment and is not affiliated with or endorsed by the original author.
 
 ## Connect
 

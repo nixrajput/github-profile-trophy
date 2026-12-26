@@ -5,4 +5,4 @@ contact_links:
     about: For questions and general discussion, please use Discussions.
   - name: Security report
     url: https://github.com/nixrajput/github-profile-trophy/security/advisories/new
-    about: Report a vulnerability privately (see SECURITY.md).
+    about: Report a vulnerability privately.
